@@ -100,7 +100,7 @@ All three classifiers are evaluated on the exact same held-out 50% test partitio
 
 ---
 
-## Hardware Profile & Memory Budget (NVIDIA RTX 2050 — 4 GB VRAM)
+### Hardware Profile & Memory Budget (NVIDIA RTX 2050 — 4 GB VRAM)
 
 All neural components are configured with `PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True`, `batch_size=128`, and explicit CUDA cache resets between pipeline stages so peak tensor allocation remains well below the 4 GB hardware ceiling:
 
