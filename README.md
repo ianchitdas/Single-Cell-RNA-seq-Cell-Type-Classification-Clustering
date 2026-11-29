@@ -114,7 +114,7 @@ All neural components are configured with `PYTORCH_CUDA_ALLOC_CONF=expandable_se
 
 ---
 
-## Repository Structure
+### Repository Structure
 
 ```text
 Single-Cell-RNA-seq-Cell-Type-Classification-Clustering/
@@ -144,7 +144,7 @@ Single-Cell-RNA-seq-Cell-Type-Classification-Clustering/
 
 ---
 
-## Installation & Quickstart
+### Installation & Quickstart
 
 ### 1. Environment Setup
 
