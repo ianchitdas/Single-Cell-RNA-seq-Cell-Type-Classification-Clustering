@@ -1,11 +1,5 @@
 # Single-Cell RNA-seq Cell Type Classification & Multi-Batch Clustering
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-CUDA-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scvi-tools](<https://img.shields.io/badge/scvi--tools-scVI%20%7C%20scANVI-0F766E?style=for-the-badge>)
-![Scanpy](https://img.shields.io/badge/Scanpy-Single--Cell-2563EB?style=for-the-badge)
-![CellTypist](<https://img.shields.io/badge/CellTypist-Immune%20Atlas-7C3AED?style=for-the-badge>)
-![GPU](<https://img.shields.io/badge/NVIDIA-RTX%202050%204GB-76B900?style=for-the-badge&logo=nvidia&logoColor=white>)
 
 An end-to-end computational genomics pipeline for **multi-batch single-cell RNA-seq (scRNA-seq) preprocessing, deep generative batch integration, unsupervised clustering, and three-way cell-type classification**—engineered to run cleanly within a **4 GB VRAM budget** on an NVIDIA RTX 2050 Laptop GPU.
 
