@@ -1,4 +1,4 @@
-# Single-Cell RNA-seq Cell Type Classification
+# Single-Cell RNA-seq Cell Type Classification & Multi-Batch Clustering
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-CUDA-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
